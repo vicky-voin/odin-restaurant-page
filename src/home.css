@@ -1,0 +1,35 @@
+div#content > img
+{
+    max-height: 300px;
+    margin: 24px 0px;
+}
+
+div#content > h2
+{
+    margin-top: 64px;
+    font-size: 2em;
+    color:firebrick;
+}
+
+div#content > ul
+{
+    font-size: 1.1em;
+}
+
+.hours-title
+{
+    font-size: 1.3em;
+    margin-bottom: 24px;
+}
+
+div#content > ul
+{
+    text-align: center;
+    list-style-type: none;
+}
+
+.promo-text
+{
+    flex-grow: 1;
+    margin-top: 64px;
+}
