@@ -1,0 +1,31 @@
+div#content > h2
+{
+    margin-top: 64px;
+    font-size: 2em;
+    color:firebrick;
+}
+
+.menu-section-title > ul
+{
+    margin-top: 12px;
+    text-align: center;
+    list-style-type: none;
+}
+
+li
+{
+    font-size: 1rem;
+}
+
+.menu-section-title
+{
+    margin-top: 48px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.promo-text
+{
+    flex-grow: 1;
+    margin-top: 64px;
+}
